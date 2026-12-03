@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Cypress generated files
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Ignore this specific test file
+cypress/e2e/assertions.cy.js
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Test reports and coverage
+coverage/
+cypress/results/
+mochawesome-report/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/

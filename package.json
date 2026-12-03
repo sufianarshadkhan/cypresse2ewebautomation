@@ -1,0 +1,25 @@
+{
+  "name": "cypressautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sufianarshadkhan/cypresse2ewebautomation.git"
+  },
+  "author": "Sufian Arshad Khan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sufianarshadkhan/cypresse2ewebautomation/issues"
+  },
+  "homepage": "https://github.com/sufianarshadkhan/cypresse2ewebautomation#readme",
+  "dependencies": {
+    "cypress": "^16.2.1"
+  },
+  "devDependencies": {
+    "cypress-xpath": "^2.0.1"
+  }
+}
