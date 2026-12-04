@@ -2,11 +2,13 @@
 # Cypress Automation Project
 
 ## Overview
-This repository contains automated UI test scripts developed using Cypress with JavaScript.
 
-The project focuses on practicing web application testing and automating UI interactions, including dynamic dropdown functionality.
+This repository contains UI automation test scripts developed using Cypress and JavaScript.
+
+The project demonstrates automation of common web application interactions, including dynamic dropdowns, JavaScript alerts, confirmation dialogs, prompts, and basic authentication.
 
 ## Technologies Used
+
 - Cypress
 - JavaScript
 - Node.js
@@ -16,18 +18,12 @@ The project focuses on practicing web application testing and automating UI inte
 
 ```text
 cypressautomation/
-│
 ├── cypress/
 │   ├── e2e/
-│   │   └── dropdown.cy.js
-│   │
+│   │   ├── dropdown.cy.js
+│   │   └── alerts.cy.js
 │   ├── fixtures/
-│   │   └── example.json
-│   │
 │   └── support/
-│       ├── commands.js
-│       └── e2e.js
-│
 ├── cypress.config.js
 ├── package.json
 ├── package-lock.json
@@ -35,9 +31,25 @@ cypressautomation/
 └── README.md
 ```
 
+## Test Scenarios
+
+### 1. Dynamic Dropdown Testing
+
+- Automates interaction with a dynamic dropdown.
+- Validates dropdown behavior.
+
+### 2. JavaScript Alerts and Authentication
+
+Automates the following scenarios on [The Internet](https://the-internet.herokuapp.com/):
+
+- JavaScript alert: verifies alert text and result message.
+- JavaScript confirmation: accepts the confirmation dialog.
+- JavaScript confirmation: cancels the confirmation dialog.
+- JavaScript prompt: enters text and verifies the result.
+- Basic authentication: verifies access using valid credentials.
+
 ## Prerequisites
 
-Make sure you have the following installed:
 - Node.js
 - npm
 
@@ -55,7 +67,7 @@ Navigate to the project directory:
 cd cypressautomation
 ```
 
-Install project dependencies:
+Install dependencies:
 
 ```bash
 npm install
@@ -69,19 +81,24 @@ npm install
 npx cypress open
 ```
 
-### Run Dynamic Dropdown Test in Headless Mode
+### Run the Dropdown Test
 
 ```bash
 npx cypress run --spec "cypress/e2e/dropdown.cy.js"
 ```
 
-## Test Coverage
+### Run the Alerts Test
 
-Currently implemented:
-- Dynamic dropdown automation.
+```bash
+npx cypress run --spec "cypress/e2e/alerts.cy.js"
+```
 
-More test scenarios will be added as the project develops.
+### Run All Cypress Tests
+
+```bash
+npx cypress run
+```
 
 ## Author
 
-SQA Analyst | Learning and practicing Cypress automation.
+SQA Analyst | Cypress Automation Practice
