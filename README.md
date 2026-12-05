@@ -81,17 +81,28 @@ npm install
 npx cypress open
 ```
 
+### Run the Alerts Test
+
+```bash
+npx cypress run --spec "cypress/e2e/alerts.cy.js"
+```
+
 ### Run the Dropdown Test
 
 ```bash
 npx cypress run --spec "cypress/e2e/dropdown.cy.js"
 ```
 
-### Run the Alerts Test
+### Run the iFrame Test
 
 ```bash
-npx cypress run --spec "cypress/e2e/alerts.cy.js"
+npx cypress run --spec "cypress/e2e/frames.cy.js"
 ```
+
+### Run the Tabs Test
+
+```bash
+npx cypress run --spec "cypress/e2e/tabs.cy.js"
 
 ### Run All Cypress Tests
 
