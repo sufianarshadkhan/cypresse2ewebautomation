@@ -26,3 +26,9 @@
 
 /// <reference types="cypress" />
 /// <reference types="cypress-xpath" />
+
+Cypress.Commands.add('getMethod', (selector) => {
+    return cy.get(selector)
+        .its('0.contentDocument.body').should('be.visible')
+        .then(cy.wrap);
+});
